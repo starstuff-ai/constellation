@@ -1,0 +1,13 @@
+{
+  "name": "openharness",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @openharness/web --filter @openharness/server dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint",
+    "smoke": "pnpm --filter @openharness/core smoke"
+  }
+}
