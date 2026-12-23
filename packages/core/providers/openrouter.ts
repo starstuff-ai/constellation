@@ -78,4 +78,4 @@ export function createOpenRouterAdapter(attribution: OpenRouterAttribution = {})
   };
 }
 
-export const openRouterAdapter = createOpenRouterAdapter({ appName: 'Parallax' });
+export const openRouterAdapter = createOpenRouterAdapter({ appName: 'Constellation' });

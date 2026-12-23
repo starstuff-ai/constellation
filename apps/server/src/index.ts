@@ -57,7 +57,7 @@ const port = Number(process.env.API_PORT ?? 8787);
 // Bound to loopback only: never reachable from other machines.
 serve({ fetch: app.fetch, hostname: '127.0.0.1', port }, (info) => {
   const configured = enabledProviders.filter((p) => process.env[KEY_ENV[p]]?.trim());
-  console.log(`Parallax API on http://127.0.0.1:${info.port} (.env keys: ${configured.join(', ') || 'none'})`);
+  console.log(`Constellation API on http://127.0.0.1:${info.port} (.env keys: ${configured.join(', ') || 'none'})`);
   console.log(`Providers: ${enabledProviders.join(', ')} (set OPENHARNESS_PROVIDERS to change)`);
   console.log(`Traces: ${dbPath}`);
 });

@@ -49,7 +49,7 @@ export function authorizeUrl(
     url.searchParams.set('code_challenge', p.challenge);
     url.searchParams.set('code_challenge_method', 'S256');
     url.searchParams.set('state', p.state);
-    url.searchParams.set('key_label', 'Parallax');
+    url.searchParams.set('key_label', 'Constellation');
     if (config.openrouterKeyLimit) url.searchParams.set('limit', config.openrouterKeyLimit.toFixed(2));
     return url.href;
   }

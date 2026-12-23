@@ -36,7 +36,7 @@ async function errorFrom(res: Response): Promise<Error> {
   const body = (await res.json().catch(() => null)) as { error?: string } | null;
   if (body?.error) return new Error(body.error);
   if (res.status === 502 || res.status === 504) {
-    return new Error('The Parallax API server is not running. Start everything with `pnpm dev` from the repo root.');
+    return new Error('The Constellation API server is not running. Start everything with `pnpm dev` from the repo root.');
   }
   return new Error(`Request failed (HTTP ${res.status}).`);
 }

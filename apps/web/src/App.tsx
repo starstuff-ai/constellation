@@ -245,13 +245,13 @@ function SignInPage({
       <section className="signin-panel">
         <div className="mobile-signin-brand">
           <span className="brand-mark"><Icon name="bolt" size={17} /></span>
-          <strong>Parallax</strong>
+          <strong>Constellation</strong>
         </div>
         <div className="signin-card">
           <header>
             <span className="welcome-mark"><Icon name="bolt" size={20} /></span>
-            <h2>Sign in to Parallax</h2>
-            <p>Connect a model provider account. Your key stays on the Parallax server and never reaches the browser.</p>
+            <h2>Sign in to Constellation</h2>
+            <p>Connect a model provider account. Your key stays on the Constellation server and never reaches the browser.</p>
           </header>
 
           {error && <p className="signin-error" role="alert">{error}</p>}
@@ -274,7 +274,7 @@ function SignInPage({
                 )}
               </div>
             ))}
-            {providers === null && <p className="signin-note">Connecting to the Parallax server…</p>}
+            {providers === null && <p className="signin-note">Connecting to the Constellation server…</p>}
           </div>
 
           <p className="signin-note signin-note--center">
@@ -291,7 +291,7 @@ function SignInPage({
           )}
         </div>
         <footer className="signin-legal">
-          <span>Parallax · open source</span>
+          <span>Constellation · open source</span>
           <a href="https://github.com/starstuff-ai/open-harness" target="_blank" rel="noreferrer">GitHub</a>
         </footer>
       </section>
@@ -902,7 +902,7 @@ export default function App() {
       <nav className="topbar">
         <div className="brand">
           <span className="brand-mark"><Icon name="bolt" size={17} /></span>
-          <strong>Parallax</strong>
+          <strong>Constellation</strong>
         </div>
         <div className="project-name">
           <span>{view === 'trace' && traceChat ? traceChat.title : (currentChat?.title ?? 'New chat')}</span>

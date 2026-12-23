@@ -138,7 +138,7 @@ export function createApp({
     const host = hostname(c.req.header('host'));
     const origin = c.req.header('origin');
     if (!host || !LOCAL_HOSTS.has(host) || (origin && !LOCAL_HOSTS.has(hostname(origin) ?? ''))) {
-      return c.json({ error: 'Forbidden: the Parallax API only accepts requests from this computer.' }, 403);
+      return c.json({ error: 'Forbidden: the Constellation API only accepts requests from this computer.' }, 403);
     }
     await next();
   });
